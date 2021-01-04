@@ -7,4 +7,6 @@
 ## step 7 add encrypted group chats hosted on icloud/drive/other cloud services
 ## step 8 adds a referral system, which acts as a way of trust, so new users when signing up can connect their ID token with the person who invited them, this will give the user a starting vouch score.
 ## step 9 add plug-in 'store'
+### potential plug-ins would be peertube. we can use this to upload videos and comment back and forth until we find the solution or the truth. all truths can be scrutinized and challenged but, each scrutiny is tied to your username, this keeps track of outsider influences, this platform is all about the search for truth and that is the incentive alone, to build outward and advance the knowledge of the universe.
+ 
 
